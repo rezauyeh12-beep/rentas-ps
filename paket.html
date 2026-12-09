@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayZone - Paket</title>
+    <!-- Huruf dari Google Fonts (butuh internet); jika offline, otomatis pakai huruf cadangan -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER: menu pindah halaman lewat href="nama.html"; class "active" menandai halaman yang sedang dibuka -->
+    <header class="site-header">
+        <a href="index.html" class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>PlayZone</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="paket.html" class="active" aria-current="page">Paket</a>
+            <a href="booking.html">Booking</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+
+    <section class="page-head">
+        <div class="wrap">
+            <h1>Pilih PlayStation untukmu</h1>
+            <p>Harga jelas per jam, tanpa biaya tersembunyi. Semua sudah termasuk TV UHD, stik controller, dan tempat duduk nyaman.</p>
+        </div>
+    </section>
+
+    <div class="wrap">
+        <div class="plans">
+            <article class="plan">
+                <div class="plan-img"><img src="images/ps4.jpeg" alt="Area bermain PlayStation 4"></div>
+                <div class="plan-body">
+                    <h2>PlayStation 4</h2>
+                    <p class="desc">Pilihan hemat untuk main bareng teman.</p>
+                    <div class="price">Rp10.000 <small>/ jam</small></div>
+                    <ul class="checks">
+                        <li>TV UHD layar lebar</li>
+                        <li>Stik controller siap pakai</li>
+                        <li>Koleksi game populer</li>
+                        <li>Tempat duduk sofa nyaman</li>
+                    </ul>
+                    <!-- ?ps=PS4 dibaca JavaScript di halaman booking untuk memilih konsol otomatis -->
+                    <a href="booking.html?ps=PS4" class="btn wide ghost">Pilih PS4</a>
+                </div>
+            </article>
+            <article class="plan featured">
+                <div class="plan-img"><img src="images/ps5.jpeg" alt="Area bermain PlayStation 5"><span class="badge">Generasi terbaru</span></div>
+                <div class="plan-body">
+                    <h2>PlayStation 5</h2>
+                    <p class="desc">Pengalaman gaming generasi terbaru.</p>
+                    <div class="price">Rp15.000 <small>/ jam</small></div>
+                    <ul class="checks">
+                        <li>Grafis lebih tajam &amp; loading super cepat</li>
+                        <li>TV UHD layar lebar</li>
+                        <li>Controller DualSense</li>
+                        <li>Game-game terbaru</li>
+                    </ul>
+                    <!-- ?ps=PS4 dibaca JavaScript di halaman booking untuk memilih konsol otomatis -->
+                    <a href="booking.html?ps=PS5" class="btn wide">Pilih PS5</a>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <section class="block light">
+        <div class="wrap">
+            <div class="sec-head">
+                <h2>Harga sesuai durasi</h2>
+                <p>Durasi bisa dipilih 1 sampai 5 jam saat booking.</p>
+            </div>
+            <div class="table-scroll">
+                <table class="price-table">
+                    <thead><tr><th>Durasi</th><th>PS4</th><th>PS5</th></tr></thead>
+                    <tbody>
+                    <tr><td>1 jam</td><td>Rp10.000</td><td>Rp15.000</td></tr>
+                    <tr><td>2 jam</td><td>Rp20.000</td><td>Rp30.000</td></tr>
+                    <tr><td>3 jam</td><td>Rp30.000</td><td>Rp45.000</td></tr>
+                    <tr><td>4 jam</td><td>Rp40.000</td><td>Rp60.000</td></tr>
+                    <tr><td>5 jam</td><td>Rp50.000</td><td>Rp75.000</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Sudah tahu mau main apa? Booking sekarang.</h2>
+            <a href="booking.html" class="btn dark">Booking sekarang</a>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="foot">
+                <div>
+                    <a href="index.html" class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>PlayZone</a>
+                    <p style="margin-top:14px;max-width:34ch">Rental PS4 dan PS5 per jam di Bojongsari, Kota Depok.</p>
+                </div>
+                <div>
+                    <h3>Halaman</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="paket.html">Paket</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Hubungi kami</h3>
+                    <ul>
+                        <li><a href="https://api.whatsapp.com/send?phone=6285282004392" target="_blank" rel="noopener">WhatsApp 0852-8200-4392</a></li>
+                        <li>Bojongsari, Kota Depok</li>
+                        <li>Buka setiap hari 10.00 - 23.00</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">© 2026 PlayZone. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

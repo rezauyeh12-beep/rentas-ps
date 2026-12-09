@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayZone - Booking</title>
+    <!-- Huruf dari Google Fonts (butuh internet); jika offline, otomatis pakai huruf cadangan -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER: menu pindah halaman lewat href="nama.html"; class "active" menandai halaman yang sedang dibuka -->
+    <header class="site-header">
+        <a href="index.html" class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>PlayZone</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="paket.html">Paket</a>
+            <a href="booking.html" class="active" aria-current="page">Booking</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+
+    <section class="page-head">
+        <div class="wrap">
+            <h1>Booking tempat</h1>
+            <p>Isi data di bawah, lalu kirim ke WhatsApp kami. Mudah dan cepat.</p>
+        </div>
+    </section>
+
+    <div class="wrap booking-grid">
+
+        <aside class="aside">
+            <h2>Cara bookingnya</h2>
+            <ol class="steps">
+                <li><h3>Pilih PlayStation</h3><p>PS4 atau PS5.</p></li>
+                <li><h3>Isi jadwal</h3><p>Tanggal, jam mulai, dan durasi.</p></li>
+                <li><h3>Kirim lewat WhatsApp</h3><p>Setelah konfirmasi, tekan tombol kirim.</p></li>
+            </ol>
+            <p class="note">Buka setiap hari pukul 10.00 sampai 23.00. Jam mulai di luar jam buka tidak bisa dipilih.</p>
+        </aside>
+
+        <div class="form-card">
+            <!-- FORM: required = wajib diisi. Pilihan PS dan durasi memakai radio yang tampil sebagai kotak -->
+            <form id="bookingForm">
+
+                <div class="field">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama" required autocomplete="name">
+                </div>
+
+                <div class="field">
+                    <label for="telepon">No. WhatsApp</label>
+                    <input type="tel" id="telepon" placeholder="08xxxxxxxxxx" required autocomplete="tel">
+                </div>
+
+                <fieldset class="field">
+                    <legend class="legend">Pilih PlayStation</legend>
+                    <div class="tiles-choice">
+                        <div>
+                            <input class="choice" type="radio" name="ps" id="ps4" value="PS4" required>
+                            <label for="ps4"><b>PS4</b><span>Rp10.000 / jam</span></label>
+                        </div>
+                        <div>
+                            <input class="choice" type="radio" name="ps" id="ps5" value="PS5">
+                            <label for="ps5"><b>PS5</b><span>Rp15.000 / jam</span></label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="row">
+                    <div class="field">
+                        <label for="tanggal">Tanggal booking</label>
+                        <input type="date" id="tanggal" required>
+                    </div>
+                    <div class="field">
+                        <label for="jam">Jam mulai</label>
+                        <input type="time" id="jam" min="10:00" max="23:00" required>
+                    </div>
+                </div>
+
+                <fieldset class="field">
+                    <legend class="legend">Durasi</legend>
+                    <div class="chips">
+                        <div><input class="choice" type="radio" name="durasi" id="d1" value="1" required><label for="d1">1 jam</label></div>
+                        <div><input class="choice" type="radio" name="durasi" id="d2" value="2"><label for="d2">2 jam</label></div>
+                        <div><input class="choice" type="radio" name="durasi" id="d3" value="3"><label for="d3">3 jam</label></div>
+                        <div><input class="choice" type="radio" name="durasi" id="d4" value="4"><label for="d4">4 jam</label></div>
+                        <div><input class="choice" type="radio" name="durasi" id="d5" value="5"><label for="d5">5 jam</label></div>
+                    </div>
+                </fieldset>
+
+                <!-- Ringkasan harga, diisi otomatis oleh JavaScript -->
+                <div class="summary">
+                    <div><span>Harga per jam</span><b id="hargaJam">-</b></div>
+                    <div><span>Perkiraan selesai</span><b id="selesai">-</b></div>
+                    <div class="total"><span>Total harga</span><b id="total">Rp0</b></div>
+                </div>
+
+                <button type="submit" class="btn">Konfirmasi booking</button>
+
+            </form>
+
+            <!-- Tampilan sukses: hidden = tersembunyi sampai form dikirim -->
+            <div id="sukses" class="sukses" hidden>
+                <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+                <h2>Satu langkah lagi</h2>
+                <p>Kirim detail booking ke WhatsApp kami agar jadwalmu kami amankan.</p>
+                <pre id="ringkasan"></pre>
+                <a id="waLink" class="btn wa wide" href="https://api.whatsapp.com/send?phone=6285282004392" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+                <button type="button" id="salinPesan" class="link-btn">Salin ringkasan booking</button>
+                <p class="hint" id="salinInfo">Jika WhatsApp tidak terbuka, salin ringkasan lalu kirim manual ke 0852-8200-4392.</p>
+                <button type="button" id="bookingBaru" class="link-btn">Booking lagi</button>
+            </div>
+        </div>
+
+    </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="foot">
+                <div>
+                    <a href="index.html" class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>PlayZone</a>
+                    <p style="margin-top:14px;max-width:34ch">Rental PS4 dan PS5 per jam di Bojongsari, Kota Depok.</p>
+                </div>
+                <div>
+                    <h3>Halaman</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="paket.html">Paket</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Hubungi kami</h3>
+                    <ul>
+                        <li><a href="https://api.whatsapp.com/send?phone=6285282004392" target="_blank" rel="noopener">WhatsApp 0852-8200-4392</a></li>
+                        <li>Bojongsari, Kota Depok</li>
+                        <li>Buka setiap hari 10.00 - 23.00</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">© 2026 PlayZone. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
